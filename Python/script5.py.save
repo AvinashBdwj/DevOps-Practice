@@ -1,0 +1,5 @@
+def check_server(server_name):
+	print (server_name, "C")
+	print ("Server is running successfully")
+
+check_server()
